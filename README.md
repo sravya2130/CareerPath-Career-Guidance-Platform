@@ -69,34 +69,34 @@ The application provides students with organized career information and practica
 
 ## 📸 Application Screenshots
 ### 🏠 1. Home / Dashboard
-![CareerPath Home](screenshots/01-home.png)
+![CareerPath Home](01-home.png)
 
 ### 🔍 2. Explore Careers
-![Explore Careers](screenshots/02-explore-careers.png)
+![Explore Careers](02-explore-careers.png)
 
 ### 💼 3. Career Details
-![Career Details](screenshots/03-career-details.png)
+![Career Details](03-career-details.png)
 
 ### 🗺️ 4. Skill Roadmaps
-![Skill Roadmaps](screenshots/04-skill-roadmaps.png)
+![Skill Roadmaps](04-skill-roadmaps.png)
 
 ### 📊 5. My Progress
-![My Progress](screenshots/05-my-progress.png)
+![My Progress](05-my-progress.png)
 
 ### 📚 6. Resources
-![Resources](screenshots/06-resources.png)
+![Resources](06-resources.png)
 
 ### 🎯 7. Internship Preparation
-![Internship Preparation](screenshots/07-internship-preparation.png)
+![Internship Preparation](07-internship-preparation.png)
 
 ### 📋 8. Internship Application Tracker
-![Application Tracker](screenshots/08-application-tracker.png)
+![Application Tracker](08-application-tracker.png)
 
 ### ℹ️ 9. About
-![About CareerPath](screenshots/09-about.png)
+![About CareerPath](09-about.png)
 
 ### 📩 10. Contact
-![Contact](screenshots/10-contact.png)
+![Contact](10-contact.png)
 
 ## 🛠️ Technology Used
 | Technology | Purpose |
